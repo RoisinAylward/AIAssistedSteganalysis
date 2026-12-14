@@ -83,4 +83,4 @@ The dataset was small and most of the messages were very short. Two of us, inclu
 
 ## 📄 Report
 
-The full [technical report (PDF)](documentation/Digital Forensics Report.pdf) and [presentation (PDF)](documentation/Digital Forensics Presentation.pdf) can be viewed in-repo. The report covers the literature review, the method, each tool's results, the AI evaluation, the answer key, the chain of custody log and the full Claude chat log.
+The full [technical report (PDF)](documentation/Digital%20Forensics%20Report.pdf) and [presentation (PDF)](documentation/Digital%20Forensics%20Presentation.pdf) can be viewed in-repo. The report covers the literature review, the method, each tool's results, the AI evaluation, the answer key, the chain of custody log and the full Claude chat log.
